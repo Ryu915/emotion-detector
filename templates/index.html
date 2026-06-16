@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Emotion Detector</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script src="/static/mywebscript.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1 style="text-align: center;">Emotion Detector</h1>
+    </header>
+    <hr>
+    <div class="container">
+        <div class="form-group">
+            <label for="textToAnalyze"><b>Enter the text to analyze emotions:</b></label>
+            <input type="text" class="form-control" id="textToAnalyze" placeholder="Enter text here...">
+        </div>
+        <button type="button" onclick="RunSentimentAnalysis()" class="btn btn-primary">Run Analysis</button>
+        <h3>Response:</h3>
+        <div id="system_response">
+            <p style="text-align: left; font-size:20px"><span id="user_input"></span></p>
+        </div>
+    </div>
+</body>
+
+</html>
